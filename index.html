@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TO-Do List App</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+
+        <section class="splash">
+        <div class="splash-content">
+            <h1>Stay Organized. Stay Productive.</h1>
+            <p>Plan your tasks, manage your time, and accomplish more every day.</p>
+            <button id="startBtn">Get Started</button>
+        </div>
+
+        <div class="image-credit">
+            (c) hooshmand.net
+        </div>
+        </section>
+
+        <div class="container" id="todo-section">
+            <div class="todo-app">
+            <h2>To-Do List <img src="images/icon.png"></h2>
+            <div class="row">
+                <input type="text" id="input-box" placeholder="Add your Task">
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <ul id="list-container">
+                <!-- <li class="checked">Task 1</li>
+                <li>Task 2</li>
+                <li>Task 3</li> -->
+            </ul>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
